@@ -1,0 +1,10 @@
+# Local terraform state
+*.tfstate
+*.tfstate.*
+
+# .terraform directory
+.terraform/
+
+# Sensitive variables
+.terraform.lock.hcl
+*.tfvars
